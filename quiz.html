@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Cyber Security | SecureLearn</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SecureLearn</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="artikel.html">Artikel</a></li>
+            <li><a href="tips.html">Tips Keamanan</a></li>
+            <li><a href="phishing.html">Simulasi Phishing</a></li>
+            <li><a href="password.html">Password Checker</a></li>
+            <li><a href="quiz.html">Kuis</a></li>
+        </ul>
+    </nav>
+
+    <section class="quiz-page">
+
+        <h1>Kuis Cyber Security</h1>
+
+        <div class="quiz-container">
+
+            <h2 id="question"></h2>
+
+            <div id="answers"></div>
+
+            <div id="feedback"></div>
+
+            <button id="nextBtn" onclick="nextQuestion()">
+                Soal Berikutnya
+            </button>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 SecureLearn | Website Edukasi Cyber Security</p>
+    </footer>
+
+    <script src="js/quiz.js"></script>
+
+</body>
+</html>

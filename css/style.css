@@ -1,0 +1,701 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-color: #0f172a;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Navbar */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #111827;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: 700;
+    color: #38bdf8;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color: #38bdf8;
+}
+
+/* Hero */
+.hero{
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 10%;
+    background: linear-gradient(
+        rgba(15,23,42,0.8),
+        rgba(15,23,42,0.9)
+    );
+}
+
+.hero-content{
+    max-width: 800px;
+}
+
+.hero h1{
+    font-size: 52px;
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+.hero p{
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn{
+    display: inline-block;
+    padding: 12px 30px;
+    background: #38bdf8;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: #0284c7;
+}
+
+/* Section Umum */
+section{
+    padding: 80px 10%;
+}
+
+section h2{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #38bdf8;
+}
+
+/* About */
+.about{
+    text-align: center;
+}
+
+.about p{
+    max-width: 900px;
+    margin: 15px auto;
+}
+
+/* Features */
+.feature-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+}
+
+.card{
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card h3{
+    margin-bottom: 15px;
+    color: #38bdf8;
+}
+
+/* Statistik */
+.stat-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.stat-box{
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    width: 250px;
+    text-align: center;
+}
+
+.stat-box h3{
+    font-size: 40px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer{
+    background: #111827;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive */
+@media(max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1{
+        font-size: 38px;
+    }
+
+}
+
+/* ========================= */
+/* HALAMAN ARTIKEL */
+/* ========================= */
+
+.article-page{
+    max-width: 1100px;
+    margin: auto;
+}
+
+.article-page h1{
+    text-align: center;
+    margin-bottom: 40px;
+    color: #38bdf8;
+}
+
+.article-card{
+    background: #1e293b;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.article-card:hover{
+    transform: translateY(-5px);
+}
+
+.article-card h2{
+    color: #38bdf8;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.article-card p{
+    margin-bottom: 10px;
+    text-align: justify;
+}
+
+.article-description{
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+.article-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 25px;
+}
+
+/* ===================== */
+/* ARTICLE DETAIL */
+/* ===================== */
+
+.article-detail{
+max-width: 1000px;
+margin: auto;
+}
+
+.article-detail h1{
+text-align: center;
+color: #38bdf8;
+margin-bottom: 20px;
+}
+
+.article-meta{
+display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+margin-bottom: 40px;
+color: #cbd5e1;
+}
+
+.article-detail p{
+text-align: justify;
+margin-bottom: 20px;
+line-height: 1.9;
+}
+
+.reference-box{
+margin-top: 40px;
+background: #1e293b;
+padding: 25px;
+border-radius: 15px;
+}
+
+.reference-box h2{
+color: #38bdf8;
+margin-bottom: 15px;
+}
+
+.reference-box li{
+margin-bottom: 10px;
+}
+
+/* ========================= */
+/* HALAMAN TIPS */
+/* ========================= */
+
+.tips-page{
+    max-width: 1200px;
+    margin: auto;
+}
+
+.tips-page h1{
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 40px;
+}
+
+.tips-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 25px;
+}
+
+.tip-card{
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.tip-card:hover{
+    transform: translateY(-8px);
+}
+
+.tip-card h3{
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.tip-card p{
+    text-align: justify;
+}
+
+/* ========================= */
+/* PHISHING */
+/* ========================= */
+
+.phishing-page{
+    max-width: 900px;
+    margin: auto;
+}
+
+.phishing-page h1{
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 40px;
+}
+
+.quiz-box{
+    background: #1e293b;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.quiz-box h2{
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+.quiz-box p{
+    white-space: pre-line;
+    margin-bottom: 20px;
+}
+
+.button-group{
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.button-group button,
+#nextBtn{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #38bdf8;
+    color: white;
+    font-size: 16px;
+}
+
+.button-group button:hover,
+#nextBtn:hover{
+    background: #0284c7;
+}
+
+#result{
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#nextBtn{
+    margin-top: 20px;
+    display: none;
+}
+
+/* ========================= */
+/* PASSWORD CHECKER */
+/* ========================= */
+
+.password-page{
+    max-width: 900px;
+    margin: auto;
+}
+
+.password-page h1{
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 40px;
+}
+
+.password-box{
+    background: #1e293b;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.password-box input{
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+#strength{
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#suggestion{
+    font-size: 16px;
+    color: #d1d5db;
+}
+
+/* ========================= */
+/* QUIZ */
+/* ========================= */
+
+.quiz-page{
+    max-width: 900px;
+    margin: auto;
+}
+
+.quiz-page h1{
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 40px;
+}
+
+.quiz-container{
+    background: #1e293b;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.quiz-container h2{
+    margin-bottom: 25px;
+}
+
+.answer-btn{
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #334155;
+    color: white;
+    font-size: 16px;
+}
+
+.answer-btn:hover{
+    background: #38bdf8;
+}
+
+#feedback{
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#nextBtn{
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #38bdf8;
+    color: white;
+    cursor: pointer;
+    display: none;
+}
+
+/* ===================== */
+/* PHISHING SIMULATION */
+/* ===================== */
+
+.phishing-simulation{
+    max-width: 900px;
+    margin: auto;
+}
+
+.phishing-simulation h1{
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.instruction{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.email-card{
+    background: white;
+    color: #333;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.email-header{
+    background: #f1f5f9;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.email-body{
+    padding: 30px;
+    line-height: 1.8;
+}
+
+.phishing-link{
+    display: inline-block;
+    margin: 20px 0;
+    padding: 12px 25px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.phishing-link:hover{
+    background: #1d4ed8;
+}
+
+/* ===================== */
+/* FAKE LOGIN */
+/* ===================== */
+
+.login-container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0f172a;
+}
+
+.login-box{
+    width: 400px;
+    background: #1e293b;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.login-box h1{
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.login-subtitle{
+    margin-bottom: 30px;
+    color: #cbd5e1;
+}
+
+.login-box input{
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.login-box button{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #38bdf8;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-box button:hover{
+    background: #0284c7;
+}
+
+/* ===================== */
+/* LOADING PAGE */
+/* ===================== */
+
+.loading-container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0f172a;
+}
+
+.loading-box{
+    text-align: center;
+}
+
+.loading-box h2{
+    margin-top: 20px;
+    color: white;
+}
+
+.spinner{
+    width: 80px;
+    height: 80px;
+    border: 8px solid #334155;
+    border-top: 8px solid #38bdf8;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: auto;
+}
+
+@keyframes spin{
+
+    0%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: rotate(360deg);
+    }
+
+}
+
+/* ===================== */
+/* WARNING PAGE */
+/* ===================== */
+
+.warning-container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0f172a;
+    padding: 30px;
+}
+
+.warning-box{
+    max-width: 900px;
+    width: 100%;
+    background: #1e293b;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.warning-icon{
+    font-size: 70px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.warning-box h1{
+    text-align: center;
+    color: #ef4444;
+    margin-bottom: 20px;
+}
+
+.warning-text{
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.user-info,
+.explanation,
+.tips-security{
+    background: #334155;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.user-info h3,
+.explanation h3,
+.tips-security h3{
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.user-info p,
+.explanation li,
+.tips-security li{
+    margin-bottom: 10px;
+}
+
+.warning-box .btn{
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0;
+}
